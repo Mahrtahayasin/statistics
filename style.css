@@ -1,0 +1,12 @@
+*{box-sizing:border-box}body{margin:0;background:#173D32;color:#F4F1E8;font:17px/1.6 system-ui,sans-serif}
+nav{position:sticky;top:0;background:#17211F;display:flex;gap:18px;padding:12px;overflow-x:auto;white-space:nowrap;z-index:2}a{color:#E5B85C}
+main{max-width:760px;padding:20px 20px 230px;margin:auto}h1,h2{font-family:"Chalkboard SE","Comic Sans MS",cursive;line-height:1.2}h1{font-size:clamp(2.4rem,9vw,4.5rem)}
+.card{background:#F5EBD7;color:#17211F;padding:16px;border-radius:6px;margin:14px 0;overflow-x:auto}.card a{color:#173D32}
+button,input,textarea{font:inherit;padding:9px 12px;margin:4px;border-radius:5px;border:2px solid #17211F;max-width:100%}button{background:#E5B85C;color:#17211F;cursor:pointer}textarea{width:100%}
+.ur{font-size:1.7rem;direction:rtl;unicode-bidi:isolate}.f{font:1.15rem Cambria,serif}
+#sir{position:fixed;right:8px;bottom:0;width:120px;pointer-events:none}#face{width:100%;animation:breathe 4s ease-in-out infinite}
+#say{background:#F4F1E8;color:#17211F;border-radius:12px;padding:6px 9px;font-size:13px;margin:0}
+.happy .mouth{d:path("M84 126q16 18 32 0")}.angry .brows{transform:rotate(0) translateY(4px)}.angry .mouth{d:path("M88 134q12-10 24 0")}.confused .brows path:first-child{transform:translateY(-8px)}.happy #face{animation:hop .5s 3}
+@keyframes breathe{50%{transform:translateY(3px)}}@keyframes hop{50%{transform:translateY(-14px)}}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #777;padding:4px 8px;text-align:left}svg.plot{width:100%;background:#fff}
+@media(max-width:700px){#sir{width:78px}#say{font-size:11px}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
